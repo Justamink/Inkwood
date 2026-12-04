@@ -10,6 +10,6 @@ Open the server link it provides to visit the website.
 ## Inkwood
 To log in as a user, use the following credentials
 
-Username: nataliero060@gmail.com
+Username: study@example.com
 
-Password: password101
+Password: inkwood-study-1
