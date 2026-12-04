@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Your Shelves — Inkwood</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Your Read, Reading and Want to Read shelves">
+
+        <link rel="stylesheet" href="css/global.css" />
+        <link rel="stylesheet" href="css/header.css" />
+        <link rel="stylesheet" href="css/sidebar.css" />
+        <link rel="stylesheet" href="css/post.css" />
+        <link rel="stylesheet" href="css/home.css" />
+        <link rel="stylesheet" href="css/footer.css" />
+        <link rel="stylesheet" href="css/forms.css" />
+        <link rel="stylesheet" href="css/shelves.css" />
+
+        <script src="js/jquery-4.0.0.min.js"></script>
+        <script src="js/pocketbase.umd.js"></script>
+        <script src="js/auth.js"></script>
+        <script src="js/shelves.js"></script>
+    </head>
+
+    <body>
+        <div class="app-shell">
+            <!-- Header -->
+            <header class="container site-header">
+                <!-- Logo and name -->
+                <section class="brand">
+                    <a href="index.html" class="brand-link">
+                        <h1 class="text-logo">Inkwood</h1>
+                        <svg class="logo-icon" width="40" height="40" viewBox="0 0 151.85988 151.85988" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="currentColor" d="M20.382927 148.85388c-5.379898-.69152-5.391591-.70546-5.006933-5.96845.437947-5.9921 1.676361-15.33148 2.290517-17.27372.638728-2.01996 2.684322-3.71797 7.127713-5.91663 1.958315-.969 3.560575-2.03066 3.560575-2.35925 0-.35369-.84685-.6587-2.075744-.74761l-2.075744-.15019v-6.83774l5.860924-.1378c5.506337-.12947 5.891883-.20334 6.372665-1.22103.281461-.59577 1.188742-2.40193 2.016182-4.01369.827435-1.61175 2.403179-4.798622 3.501643-7.08194 1.098469-2.283319 2.764876-5.470196 3.703122-7.08195.93825-1.611754 1.86159-3.260138 2.051865-3.663077.190275-.402938.913357-1.615378 1.606855-2.694315 1.390421-2.163203 1.378016-2.143237 5.002337-8.050711 4.482278-7.30591 7.215271-10.7156 18.790966-23.443694 7.346116-8.077449 13.066265-13.734021 18.005651-17.805532 1.880379-1.549984 6.121202-5.347487 9.424049-8.438894 3.30285-3.091408 6.11519-5.510729 6.24965-5.376269.13446.134459-.54315 1.862875-1.50581 3.840922-.96266 1.978042-1.68105 4.037595-1.59643 4.576775.09978.635779 1.14485-1.004655 2.97349-4.667444 2.65444-5.316898 3.01728-5.795686 6.1933-8.172442 1.85552-1.38857 5.41595-3.593466 7.91207-4.89977 5.11897-2.6789322 8.74094-4.7796449 12.43573-7.2126274 4.31564-2.8418055 4.47786-2.0996133.91762 4.1983551-1.13891 2.0146923-2.61818 4.8718903-3.28728 6.3493323-.66909 1.477441-2.93487 5.873133-5.03506 9.768205-4.64426 8.613355-5.84057 10.843725-8.51407 15.873335-2.12466 3.997086-3.51923 5.833934-5.05959 6.664172-.47894.258145-3.8856 1.5224-7.57036 2.809461-3.68476 1.287064-7.618739 2.810811-8.74217 3.386109-3.622984 1.855285-3.145734 2.840546.533094 1.100545 3.280818-1.551748 14.375846-5.16403 14.740666-4.799212.52495.524948-3.97658 6.336894-15.980065 20.631955-1.80451 2.149005-5.018006 5.995236-7.141101 8.54718-4.013619 4.824341-6.381842 6.822237-8.131294 6.859771-.564685.012117-1.686051.323943-2.491927.692952l-1.465231.670914 2.319949.039669c1.275971.021817 2.319948.224185 2.319948.449709 0 .373453-2.577751 2.564661-7.986514 6.788903-4.663263 3.642007-12.771069 7.710643-21.696767 10.887813-1.417079.50442-3.93963 1.64136-5.605666 2.52652l-3.02916 1.60939 3.407825.2442 3.407819.24421v6.83774l-1.831539.15159c-1.861287.15404-2.405499 1.00192-1.221025 1.90235.335782.25527 1.709436.86224 3.052564 1.34883 1.516631.54945 3.274932 1.7381 4.639898 3.13667 2.102225 2.15397 2.235121 2.46444 3.054591 7.13605.471208 2.68626.998838 7.67921 1.172507 11.09545l.315767 6.21134-1.272944.48397c-3.611633 1.37314-28.354962 2.01442-36.639128.9496z"/>
+                        </svg>
+                    </a>
+                </section>
+
+                <!-- Main nav -->
+                <nav class="nav-primary" id="primary-nav" aria-label="Browse sections">
+                    <a href="index.html">Browse</a>
+                    <a href="index.html">Following</a>
+                    <a href="index.html">Buddy Read</a>
+                    <a href="Book.html">Book</a>
+                </nav>
+
+                <!-- account info (filled in by js/auth.js) -->
+                <div class="header-account">
+                    <span>Hi, Natalie!</span>
+                    <img class="header-avatar" src="Images/avatars/sweetpeatzu.png" alt="sweetpeatzu's profile picture" />
+                </div>
+            </header>
+
+            <!-- Sidebar nav -->
+            <aside class="sidebar">
+                <nav class="sidebar-nav" aria-label="Sidebar navigation">
+                    <!-- Home -->
+                    <a href="index.html" class="sidebar-link">
+                        <svg class="sidebar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 11.5 12 4l9 7.5" />
+                            <path d="M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9" />
+                        </svg>
+                        <span>Home</span>
+                    </a>
+
+                    <!-- Friends -->
+                    <a href="Friends.html" class="sidebar-link">
+                        <svg class="sidebar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="8.5" cy="8" r="3" />
+                            <path d="M2.5 20c0-3.3 2.7-6 6-6s6 2.7 6 6" />
+                            <circle cx="17" cy="8.5" r="2.5" />
+                            <path d="M15.5 14.2c2.6.4 4.5 2.7 4.5 5.3" />
+                        </svg>
+                        <span>Friends</span>
+                    </a>
+
+                    <!-- Shelves -->
+                    <a href="Shelves.html" class="sidebar-link" aria-current="page">
+                        <svg class="sidebar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="4" height="14" />
+                            <rect x="10" y="7" width="4" height="11" />
+                            <rect x="16" y="2" width="4" height="16" />
+                            <path d="M3 20.5h18" />
+                        </svg>
+                        <span>Shelves</span>
+                    </a>
+
+                    <!-- Settings -->
+                    <a href="index.html" class="sidebar-link">
+                        <svg class="sidebar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="3" />
+                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                        </svg>
+                        <span>Settings</span>
+                    </a>
+
+                    <!-- Log Out -->
+                    <a href="HomeAlt.html" class="sidebar-link">
+                        <svg class="sidebar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                            <path d="M16 17l5-5-5-5" />
+                            <path d="M21 12H9" />
+                        </svg>
+                        <span>Log Out</span>
+                    </a>
+
+                    <!-- Post button -->
+                    <button class="sidebar-post-button" type="button" onclick="window.location.href='PostCreation.html'">Post</button>
+                </nav>
+
+                <footer class="sidebar-footer">
+                    <div class="footer-col">
+                        <h2 class="footer-heading">Contact us</h2>
+                        <span class="footer-text">Contact Info</span>
+                    </div>
+
+                    <div class="footer-col">
+                        <h2 class="footer-heading">Follow us</h2>
+                        <div class="footer-socials">
+                            <a href="#" aria-label="Twitter">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22 4.01c-.9.4-1.8.7-2.8.9 1-.6 1.8-1.6 2.2-2.7-1 .6-2 1-3.1 1.2A4.7 4.7 0 0 0 12 6.6c0 .4 0 .7.1 1A13.3 13.3 0 0 1 2.7 3.1a4.7 4.7 0 0 0 1.4 6.2 4.6 4.6 0 0 1-2.1-.6v.1c0 2.3 1.6 4.2 3.8 4.6-.7.2-1.4.2-2 .1.6 1.8 2.3 3.2 4.3 3.2A9.4 9.4 0 0 1 1 19.5a13.2 13.2 0 0 0 7.2 2.1c8.6 0 13.3-7.2 13.3-13.3v-.6c.9-.7 1.7-1.5 2.5-2.5z"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Facebook">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Instagram">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                    <path d="M16 11.4a4 4 0 1 1-7.9-1.2 4 4 0 0 1 7.9 1.2z"/>
+                                    <line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-legal">
+                        <a href="Privacy.html">Privacy</a>
+                        <a href="Terms.html">Terms</a>
+                        <a href="Accessibility.html">Accessibility</a>
+                    </div>
+
+                    <span class="footer-text footer-copyright">© 2026 Inkwood.</span>
+                </footer>
+            </aside>
+
+            <!-- Main: toolbar + three shelf carousels (filled in by js/shelves.js) -->
+            <main class="feed shelves-feed">
+                <div class="shelves-toolbar">
+                    <h2 class="shelves-page-title">Your Shelves</h2>
+                    <button class="shelf-add-btn" id="addBookBtn" type="button">+ Add a book</button>
+                </div>
+
+                <p class="form-error" id="shelvesError" role="alert" hidden></p>
+
+                <!-- Currently Reading -->
+                <section class="carousel-card shelf-card">
+                    <div class="shelf-card-header">
+                        <h2 class="carousel-heading">Currently Reading</h2>
+                        <div class="shelf-card-actions">
+                            <button class="shelf-view-all" type="button" data-open="Reading">View all (<span data-count="Reading">0</span>)</button>
+                            <button class="shelf-plus-btn" type="button" data-add="Reading" aria-label="Add a book to Currently Reading">+</button>
+                        </div>
+                    </div>
+                    <div class="carousel-row">
+                        <button class="carousel-arrow" type="button" aria-label="Scroll left" data-dir="-1">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M15 18l-6-6 6-6" /></svg>
+                        </button>
+                        <div class="carousel-scroll" data-shelf="Reading"><p class="shelf-empty">Loading…</p></div>
+                        <button class="carousel-arrow" type="button" aria-label="Scroll right" data-dir="1">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M9 18l6-6-6-6" /></svg>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Want to Read -->
+                <section class="carousel-card shelf-card">
+                    <div class="shelf-card-header">
+                        <h2 class="carousel-heading">Want to Read</h2>
+                        <div class="shelf-card-actions">
+                            <button class="shelf-view-all" type="button" data-open="Want to Read">View all (<span data-count="Want to Read">0</span>)</button>
+                            <button class="shelf-plus-btn" type="button" data-add="Want to Read" aria-label="Add a book to Want to Read">+</button>
+                        </div>
+                    </div>
+                    <div class="carousel-row">
+                        <button class="carousel-arrow" type="button" aria-label="Scroll left" data-dir="-1">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M15 18l-6-6 6-6" /></svg>
+                        </button>
+                        <div class="carousel-scroll" data-shelf="Want to Read"><p class="shelf-empty">Loading…</p></div>
+                        <button class="carousel-arrow" type="button" aria-label="Scroll right" data-dir="1">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M9 18l6-6-6-6" /></svg>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Read -->
+                <section class="carousel-card shelf-card">
+                    <div class="shelf-card-header">
+                        <h2 class="carousel-heading">Read</h2>
+                        <div class="shelf-card-actions">
+                            <button class="shelf-view-all" type="button" data-open="Read">View all (<span data-count="Read">0</span>)</button>
+                            <button class="shelf-plus-btn" type="button" data-add="Read" aria-label="Add a book to Read">+</button>
+                        </div>
+                    </div>
+                    <div class="carousel-row">
+                        <button class="carousel-arrow" type="button" aria-label="Scroll left" data-dir="-1">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M15 18l-6-6 6-6" /></svg>
+                        </button>
+                        <div class="carousel-scroll" data-shelf="Read"><p class="shelf-empty">Loading…</p></div>
+                        <button class="carousel-arrow" type="button" aria-label="Scroll right" data-dir="1">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M9 18l6-6-6-6" /></svg>
+                        </button>
+                    </div>
+                </section>
+            </main>
+        </div>
+
+        <!-- Book list pop up (Add a book) -->
+        <dialog class="picker-dialog" id="bookDialog" aria-labelledby="bookDialogTitle">
+            <div class="picker-inner">
+                <div class="picker-header">
+                    <h2 class="picker-title" id="bookDialogTitle">Select a book</h2>
+                    <button class="picker-close" type="button" data-close aria-label="Close">×</button>
+                </div>
+
+                <label for="bookSearch" class="visually-hidden">Search books</label>
+                <input class="picker-search" id="bookSearch" type="search" placeholder="Search by title or author" autocomplete="off" />
+
+                <ul class="picker-list" id="bookList"></ul>
+            </div>
+        </dialog>
+
+        <!-- Choose a shelf pop up (adding or moving a book) -->
+        <dialog class="picker-dialog shelf-small-dialog" id="shelfDialog" aria-labelledby="shelfDialogTitle">
+            <div class="picker-inner">
+                <div class="picker-header">
+                    <h2 class="picker-title" id="shelfDialogTitle">Add to a shelf</h2>
+                    <button class="picker-close" type="button" data-close aria-label="Close">×</button>
+                </div>
+                <p class="shelf-dialog-book" id="shelfDialogBook"></p>
+                <div class="shelf-choices" id="shelfChoices"></div>
+            </div>
+        </dialog>
+
+        <!-- Chapter pop up (Reading shelf progress) -->
+        <dialog class="picker-dialog" id="chapterDialog" aria-labelledby="chapterDialogTitle">
+            <div class="picker-inner">
+                <div class="picker-header">
+                    <h2 class="picker-title" id="chapterDialogTitle">What chapter are you on?</h2>
+                    <button class="picker-close" type="button" data-close aria-label="Close">×</button>
+                </div>
+                <p class="shelf-dialog-book" id="chapterDialogBook"></p>
+                <button class="shelf-action-btn" id="chapterNone" type="button">Not started yet</button>
+                <div class="chapter-grid" id="chapterGrid"></div>
+            </div>
+        </dialog>
+
+        <!-- Rating pop up (when finishing a book, or editing a rating) -->
+        <dialog class="picker-dialog shelf-small-dialog" id="ratingDialog" aria-labelledby="ratingDialogTitle">
+            <div class="picker-inner">
+                <div class="picker-header">
+                    <h2 class="picker-title" id="ratingDialogTitle">Rate this book</h2>
+                    <button class="picker-close" type="button" data-close aria-label="Close">×</button>
+                </div>
+                <p class="shelf-dialog-book" id="ratingBook"></p>
+                <p id="ratingIntro"></p>
+                <div class="rating-picker-wrap">
+                    <div id="ratingPicker"></div>
+                    <span class="rating-value" id="ratingValue" aria-live="polite"></span>
+                </div>
+                <div class="rating-actions">
+                    <button class="shelf-action-btn is-primary" id="ratingSave" type="button" disabled>Save rating</button>
+                    <button class="shelf-action-btn" id="ratingSkip" type="button">Skip rating</button>
+                </div>
+            </div>
+        </dialog>
+
+        <!-- Full shelf pop up (opened by clicking a shelf) -->
+        <dialog class="picker-dialog shelf-list-dialog" id="shelfListDialog" aria-labelledby="shelfListTitle">
+            <div class="picker-inner">
+                <div class="picker-header">
+                    <h2 class="picker-title" id="shelfListTitle"></h2>
+                    <button class="picker-close" type="button" data-close aria-label="Close">×</button>
+                </div>
+                <p class="form-error" id="shelfListError" role="alert" hidden></p>
+                <ul class="picker-list shelf-list" id="shelfList"></ul>
+            </div>
+        </dialog>
+    </body>
+</html>

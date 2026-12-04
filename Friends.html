@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Friends — Inkwood</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Friends and friend activity on Inkwood">
+
+        <link rel="stylesheet" href="css/global.css" />
+        <link rel="stylesheet" href="css/header.css" />
+        <link rel="stylesheet" href="css/sidebar.css" />
+        <link rel="stylesheet" href="css/post.css" />
+        <link rel="stylesheet" href="css/home.css" />
+        <link rel="stylesheet" href="css/friends-page.css" />
+        <link rel="stylesheet" href="css/footer.css" />
+    </head>
+
+    <body>
+        <div class="app-shell">
+            <!-- Header -->
+            <header class="container site-header">
+                <!-- Logo and name -->
+                <section class="brand">
+                    <a href="index.html" class="brand-link">
+                        <h1 class="text-logo">Inkwood</h1>
+                        <svg class="logo-icon" width="40" height="40" viewBox="0 0 151.85988 151.85988" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="currentColor" d="M20.382927 148.85388c-5.379898-.69152-5.391591-.70546-5.006933-5.96845.437947-5.9921 1.676361-15.33148 2.290517-17.27372.638728-2.01996 2.684322-3.71797 7.127713-5.91663 1.958315-.969 3.560575-2.03066 3.560575-2.35925 0-.35369-.84685-.6587-2.075744-.74761l-2.075744-.15019v-6.83774l5.860924-.1378c5.506337-.12947 5.891883-.20334 6.372665-1.22103.281461-.59577 1.188742-2.40193 2.016182-4.01369.827435-1.61175 2.403179-4.798622 3.501643-7.08194 1.098469-2.283319 2.764876-5.470196 3.703122-7.08195.93825-1.611754 1.86159-3.260138 2.051865-3.663077.190275-.402938.913357-1.615378 1.606855-2.694315 1.390421-2.163203 1.378016-2.143237 5.002337-8.050711 4.482278-7.30591 7.215271-10.7156 18.790966-23.443694 7.346116-8.077449 13.066265-13.734021 18.005651-17.805532 1.880379-1.549984 6.121202-5.347487 9.424049-8.438894 3.30285-3.091408 6.11519-5.510729 6.24965-5.376269.13446.134459-.54315 1.862875-1.50581 3.840922-.96266 1.978042-1.68105 4.037595-1.59643 4.576775.09978.635779 1.14485-1.004655 2.97349-4.667444 2.65444-5.316898 3.01728-5.795686 6.1933-8.172442 1.85552-1.38857 5.41595-3.593466 7.91207-4.89977 5.11897-2.6789322 8.74094-4.7796449 12.43573-7.2126274 4.31564-2.8418055 4.47786-2.0996133.91762 4.1983551-1.13891 2.0146923-2.61818 4.8718903-3.28728 6.3493323-.66909 1.477441-2.93487 5.873133-5.03506 9.768205-4.64426 8.613355-5.84057 10.843725-8.51407 15.873335-2.12466 3.997086-3.51923 5.833934-5.05959 6.664172-.47894.258145-3.8856 1.5224-7.57036 2.809461-3.68476 1.287064-7.618739 2.810811-8.74217 3.386109-3.622984 1.855285-3.145734 2.840546.533094 1.100545 3.280818-1.551748 14.375846-5.16403 14.740666-4.799212.52495.524948-3.97658 6.336894-15.980065 20.631955-1.80451 2.149005-5.018006 5.995236-7.141101 8.54718-4.013619 4.824341-6.381842 6.822237-8.131294 6.859771-.564685.012117-1.686051.323943-2.491927.692952l-1.465231.670914 2.319949.039669c1.275971.021817 2.319948.224185 2.319948.449709 0 .373453-2.577751 2.564661-7.986514 6.788903-4.663263 3.642007-12.771069 7.710643-21.696767 10.887813-1.417079.50442-3.93963 1.64136-5.605666 2.52652l-3.02916 1.60939 3.407825.2442 3.407819.24421v6.83774l-1.831539.15159c-1.861287.15404-2.405499 1.00192-1.221025 1.90235.335782.25527 1.709436.86224 3.052564 1.34883 1.516631.54945 3.274932 1.7381 4.639898 3.13667 2.102225 2.15397 2.235121 2.46444 3.054591 7.13605.471208 2.68626.998838 7.67921 1.172507 11.09545l.315767 6.21134-1.272944.48397c-3.611633 1.37314-28.354962 2.01442-36.639128.9496z"/>
+                        </svg>      
+                    </a>
+                </section>
+
+                <!-- Main nav -->
+                <nav class="nav-primary" id="primary-nav" aria-label="Browse sections">
+                    <a href="index.html">Browse</a>
+                    <a href="index.html">Following</a>
+                    <a href="index.html">Buddy Read</a>
+                    <a href="Book.html">Book</a>
+                </nav>
+
+                <!-- account info -->
+                <div class="header-account">
+                    <span>Hi, Natalie!</span>
+                    <img class="header-avatar" src="Images/avatars/sweetpeatzu.png" alt="sweetpeatzu's profile picture" />
+                </div>
+            </header>
+
+            <!-- Sidebar nav -->
+            <aside class="sidebar">
+                <nav class="sidebar-nav" aria-label="Sidebar navigation">
+                    <!-- Home -->
+                    <a href="index.html" class="sidebar-link">
+                        <svg class="sidebar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 11.5 12 4l9 7.5" />
+                            <path d="M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9" />
+                        </svg>
+                        <span>Home</span>
+                    </a>
+
+                    <!-- Friends -->
+                    <a href="Friends.html" class="sidebar-link" aria-current="page">
+                        <svg class="sidebar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="8.5" cy="8" r="3" />
+                            <path d="M2.5 20c0-3.3 2.7-6 6-6s6 2.7 6 6" />
+                            <circle cx="17" cy="8.5" r="2.5" />
+                            <path d="M15.5 14.2c2.6.4 4.5 2.7 4.5 5.3" />
+                        </svg>
+                        <span>Friends</span>
+                    </a>
+
+                    <!-- Shelves -->
+                    <a href="Shelves.html" class="sidebar-link">
+                        <svg class="sidebar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="4" height="14" />
+                            <rect x="10" y="7" width="4" height="11" />
+                            <rect x="16" y="2" width="4" height="16" />
+                            <path d="M3 20.5h18" />
+                        </svg>
+                        <span>Shelves</span>
+                    </a>
+
+                    <!-- Settings -->
+                    <a href="index.html" class="sidebar-link">
+                        <svg class="sidebar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="3" />
+                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                        </svg>
+                        <span>Settings</span>
+                    </a>
+
+                    <!-- Log Out -->
+                    <a href="HomeAlt.html" class="sidebar-link">
+                        <svg class="sidebar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                            <path d="M16 17l5-5-5-5" />
+                            <path d="M21 12H9" />
+                        </svg>
+                        <span>Log Out</span>
+                    </a>
+
+                    <!-- Post button -->
+                    <button class="sidebar-post-button" type="button" onclick="window.location.href='PostCreation.html'">Post</button>
+                </nav>
+
+                <!-- footer info -->
+                <footer class="sidebar-footer">
+                    <div class="footer-col">
+                        <h2 class="footer-heading">Contact us</h2>
+                        <span class="footer-text">Contact Info</span>
+                    </div>
+
+                    <div class="footer-col">
+                        <h2 class="footer-heading">Follow us</h2>
+                        <div class="footer-socials">
+                            <a href="#" aria-label="Twitter">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22 4.01c-.9.4-1.8.7-2.8.9 1-.6 1.8-1.6 2.2-2.7-1 .6-2 1-3.1 1.2A4.7 4.7 0 0 0 12 6.6c0 .4 0 .7.1 1A13.3 13.3 0 0 1 2.7 3.1a4.7 4.7 0 0 0 1.4 6.2 4.6 4.6 0 0 1-2.1-.6v.1c0 2.3 1.6 4.2 3.8 4.6-.7.2-1.4.2-2 .1.6 1.8 2.3 3.2 4.3 3.2A9.4 9.4 0 0 1 1 19.5a13.2 13.2 0 0 0 7.2 2.1c8.6 0 13.3-7.2 13.3-13.3v-.6c.9-.7 1.7-1.5 2.5-2.5z"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Facebook">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Instagram">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                    <path d="M16 11.4a4 4 0 1 1-7.9-1.2 4 4 0 0 1 7.9 1.2z"/>
+                                    <line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-legal">
+                        <a href="Privacy.html">Privacy</a>
+                        <a href="Terms.html">Terms</a>
+                        <a href="Accessibility.html">Accessibility</a>
+                    </div>
+
+                    <span class="footer-text footer-copyright">© 2026 Inkwood.</span>
+                </footer>
+            </aside>
+
+            <!-- Main feed: search/filter bar + posts -->
+            <main class="feed friends-feed">
+                <!-- Search + filters -->
+                <div class="search-card">
+                    <form class="search-row" action="SearchResults.html" method="get">
+                        <div class="search-input-wrap">
+                            <label for="searchPostsInput" class="visually-hidden">Search posts</label>
+                            <input type="text" id="searchPostsInput" class="search-input" name="q" placeholder="Search posts" />
+                            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="11" cy="11" r="7" />
+                                <path d="M21 21l-4.3-4.3" />
+                            </svg>
+                        </div>
+                        <button class="search-btn" type="submit">Search</button>
+                    </form>
+
+                    <div class="filter-row">
+                        <button class="filter-dropdown" type="button">
+                            Sort By
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 9l6 6 6-6" />
+                            </svg>
+                        </button>
+                        <button class="filter-dropdown" type="button">
+                            Date
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 9l6 6 6-6" />
+                            </svg>
+                        </button>
+                        <button class="filter-dropdown" type="button">
+                            User
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 9l6 6 6-6" />
+                            </svg>
+                        </button>
+                        <button class="filter-dropdown" type="button">
+                            Post Type
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 9l6 6 6-6" />
+                            </svg>
+                        </button>
+                        <button class="filter-dropdown" type="button">
+                            Read Status
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 9l6 6 6-6" />
+                            </svg>
+                        </button>
+
+                        <button class="clear-filters-btn" type="button" onclick="document.querySelectorAll('.filter-dropdown').forEach(b => b.classList.remove('filter-active'))">
+                            Clear all
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Post 1 -->
+                <article class="post" tabindex="0" role="link" aria-label="Open post: Ainsley Vickers on The Raven Scholar" onclick="window.location.href='Post.html'" onkeydown="if(event.key==='Enter'){window.location.href='Post.html'}">
+                    <div class="post-top">
+                        <div class="post-user">
+                            <img class="header-avatar" src="Images/avatars/leahsp.png" alt="leah.isabel's profile picture" />
+                            <div class="user-names">
+                                <span class="display-name">Leah Swanson-Perez</span>
+                                <span class="username">@leah.isabels</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h2 class="book-title">Gone Girl</h2>
+                            <span class="book-author">Gillian Flynn</span>
+                        </div>
+                    </div>
+
+                    <div class="post-content">
+                        <!-- Image from Alibris.com -->
+                        <img class="post-cover" src="Images/books/Gone_Girl.png" alt="Book cover for Gone Girl" />
+                        <p class="post-text">
+                            I cannot shut up about the narration in this book and the incredibly clever way the author is able to make you switch sides just by changing POVs.
+                            Even in the beginning, you're in the mind if Nick so much you start to hope he "gets way with it" or comes out mostly unscathed, despite the walking red flag
+                            he's shown to be. Then after Amy's reveal, it's really a toss up about who you're rooting for based solely on whose perspective you're reading at any given moment!
+                        </p>
+                    </div>
+
+                    <div class="post-footer" onclick="event.stopPropagation()">
+                        <div class="post-tags">
+                            <span class="tag tag-chapter">Discussion</span>
+                            <span class="tag tag-status">Read</span>
+                            <span class="timestamp">46min ago</span>
+                        </div>
+                        <div class="post-actions">
+                            <button class="post-action" type="button" aria-label="Like post">
+                                <svg class="action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0L12 5.36l-.77-.78a5.4 5.4 0 0 0-7.65 7.65l.77.78L12 21l7.65-7.99.77-.78a5.4 5.4 0 0 0 0-7.65z" />
+                                </svg>
+                                <span class="action-count">23</span>
+                            </button>
+                            <button class="post-action" type="button" aria-label="View comments">
+                                <svg class="action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                                </svg>
+                                <span class="action-count">8</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="post" tabindex="0" role="link" aria-label="Open post: Ainsley Vickers on The Raven Scholar" onclick="window.location.href='Post.html'" onkeydown="if(event.key==='Enter'){window.location.href='Post.html'}">
+                    <div class="post-top">
+                        <div class="post-user">
+                            <!-- Picture from avataaars generator -->
+                            <img class="header-avatar" src="Images/avatars/hansfuchtner.png" alt="hans_fuchtner's profile picture" />
+                            <div class="user-names">
+                                <span class="display-name">Hans Fuchtner</span>
+                                <span class="username">@hans_fuchtner</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h2 class="book-title">Dungeon Crawler Carl</h2>
+                            <span class="book-author">Matt Dinniman</span>
+                        </div>
+                    </div>
+
+                    <div class="post-content">
+                        <!-- Image from Alibris.com -->
+                        <img class="post-cover" src="Images/books/Dungeon_Crawler_Carl.png" alt="Book cover for Dungeon Crawler Carl" />
+                        <div class="post-text-wrap">
+                            <p class="post-text">
+                                Absolute must read. This book has been so hyped it made me skeptical but it is WELL deserved! I've recommended it to so many people and they've never been disappointed.
+                                It's the kind of book that even makes non-readers fall in love with it! The hardest part is always figuring out how to describe it.. Aliens take over earth and turn it into an 18-level world dungeon
+                                and some guy and his ex-girlfriend's sassy and now-sentient cat have to survive and take down the space empire? And it's somehow both REALLY funny and REALLY emotionally hard-hitting? Just trust me..
+
+                            </p>
+                            <button class="spoiler-overlay-btn" type="button" onclick="event.stopPropagation(); this.closest('.post').classList.remove('is-spoiler')">
+                                View Spoilers
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="post-footer" onclick="event.stopPropagation()">
+                        <div class="post-tags">
+                            <span class="tag tag-chapter">Review</span>
+                            <span class="tag tag-status">Reading</span>
+                            <span class="timestamp">12h ago</span>
+                            <button class="hide-spoiler-btn" type="button" onclick="this.closest('.post').classList.add('is-spoiler')">
+                                Hide Spoilers
+                            </button>
+                        </div>
+                        <div class="post-actions">
+                            <button class="post-action" type="button" aria-label="Like post">
+                                <svg class="action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0L12 5.36l-.77-.78a5.4 5.4 0 0 0-7.65 7.65l.77.78L12 21l7.65-7.99.77-.78a5.4 5.4 0 0 0 0-7.65z" />
+                                </svg>
+                                <span class="action-count">56</span>
+                            </button>
+                            <button class="post-action" type="button" aria-label="View comments">
+                                <svg class="action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                                </svg>
+                                <span class="action-count">12</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="post" tabindex="0" role="link" aria-label="Open post: Ainsley Vickers on The Raven Scholar" onclick="window.location.href='Post.html'" onkeydown="if(event.key==='Enter'){window.location.href='Post.html'}">
+                    <div class="post-top">
+                        <div class="post-user">
+                            <!-- Picture from avataaars generator -->
+                            <img class="header-avatar" src="Images/avatars/mpmarble.png" alt="marypeytonm's profile picture" />
+                            <div class="user-names">
+                                <span class="display-name">Mary Peyton Marble</span>
+                                <span class="username">@marypeytonm</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h2 class="book-title">Ready Player One</h2>
+                            <span class="book-author">Ernest Cline</span>
+                        </div>
+                    </div>
+
+                    <div class="post-content">
+                        <!-- Image from Alibris.com -->
+                        <img class="post-cover" src="Images/books/Ready_Player_One.png" alt="Book cover for Ready Player One" />
+                        <p class="post-text">
+                            Finally understand why people love this book so much! Full of nostalgia and puzzles you're trying to solve right along-side Wade.
+                            Even though I know nothing about the references they're making, I always felt like I was in on something niche and special. There was a
+                            bit of some weird pacing in the back half, but overall really enjoyable and a new favorite!
+                        </p>
+                    </div>
+
+                    <div class="post-footer" onclick="event.stopPropagation()">
+                        <div class="post-tags">
+                            <span class="tag tag-chapter">Review</span>
+                            <span class="tag tag-status">Read</span>
+                            <span class="timestamp">1wk ago</span>
+                        </div>
+                        <div class="post-actions">
+                            <button class="post-action" type="button" aria-label="Like post">
+                                <svg class="action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0L12 5.36l-.77-.78a5.4 5.4 0 0 0-7.65 7.65l.77.78L12 21l7.65-7.99.77-.78a5.4 5.4 0 0 0 0-7.65z" />
+                                </svg>
+                                <span class="action-count">12</span>
+                            </button>
+                            <button class="post-action" type="button" aria-label="View comments">
+                                <svg class="action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                                </svg>
+                                <span class="action-count">3</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </main>
+
+            <!-- Friends panel -->
+            <aside class="shelves-panel friends-panel">
+                <div class="friends-panel-card">
+                    <div class="friends-search-wrap">
+                        <div class="friends-search-row">
+                            <div class="friends-search-input-wrap">
+                                <label for="friendsUsernameSearch" class="visually-hidden">Search by username</label>
+                                <input type="text" id="friendsUsernameSearch" class="friends-search-input" placeholder="Username" />
+                                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="11" cy="11" r="7" />
+                                    <path d="M21 21l-4.3-4.3" />
+                                </svg>
+                            </div>
+                            <button class="friends-search-btn" type="button">Search</button>
+                        </div>
+                    </div>
+
+                    <div class="friends-scroll">
+                        <!-- Suggested -->
+                        <section class="friends-section">
+                            <h3 class="friends-section-heading">Suggested Friends</h3>
+
+                            <div class="friend-row">
+                                <div class="post-user">
+                                    <!-- Picture from avataaars generator -->
+                                    <img class="header-avatar" src="Images/avatars/aylinsarikaya.png" alt="aylin.s27's profile picture" />
+                                    <div class="user-names">
+                                        <span class="display-name">Aylin Sarikaya</span>
+                                        <span class="username">@aylin.s27</span>
+                                        <span class="friend-note">1 new post <span class="dot">●</span></span>
+                                    </div>
+                                </div>
+                                <button class="friend-action-btn" type="button">Follow Back</button>
+                            </div>
+
+                            <div class="friend-row">
+                                <div class="post-user">
+                                    <!-- Picture from avataaars generator -->
+                                    <img class="header-avatar" src="Images/avatars/taylormaupin.png" alt="tayl0r_maupin's profile picture" />
+                                    <div class="user-names">
+                                        <span class="display-name">Taylor Maupin</span>
+                                        <span class="username">@tayl0r_maupin</span>
+                                        <span class="friend-note">You may also know</span>
+                                    </div>
+                                </div>
+                                <button class="friend-action-btn" type="button">Follow Back</button>
+                            </div>
+                        </section>
+
+                        <!-- Friends (following) -->
+                        <section class="friends-section">
+                            <h3 class="friends-section-heading">Friends</h3>
+
+                            <div class="friend-row">
+                                <div class="post-user">
+                                    <!-- Picture from avataaars generator -->
+                                    <img class="header-avatar" src="Images/avatars/meaghandodge.png" alt="meaghan.dodge's profile picture" />
+                                    <div class="user-names">
+                                        <span class="display-name">Meaghan Dodge</span>
+                                        <span class="username">@meaghan.dodge</span>
+                                        <span class="friend-note">2 new posts <span class="dot">●</span></span>
+                                    </div>
+                                </div>
+                                <span class="following">Following</span>
+                            </div>
+
+                            <div class="friend-row">
+                                <div class="post-user">
+                                    <!-- Picture from avataaars generator -->
+                                    <img class="header-avatar" src="Images/avatars/frankieciviletti.png" alt="francesco_civ's profile picture" />
+                                    <div class="user-names">
+                                        <span class="display-name">Francesco Civiletti</span>
+                                        <span class="username">@francesco_civ</span>
+                                    </div>
+                                </div>
+                                <span class="following">Following</span>
+                            </div>
+
+                            <div class="friend-row">
+                                <div class="post-user">
+                                    <!-- Picture from avataaars generator -->
+                                    <img class="header-avatar" src="Images/avatars/josephcarbone.png" alt="_josephcarbone_'s profile picture" />
+                                    <div class="user-names">
+                                        <span class="display-name">Joseph Carbone</span>
+                                        <span class="username">@_josephcarbone_</span>
+                                    </div>
+                                </div>
+                                <span class="following">Following</span>
+                            </div>
+
+                            <div class="friend-row">
+                                <div class="post-user">
+                                    <!-- Picture from avataaars generator -->
+                                    <img class="header-avatar" src="Images/avatars/matthewdewey.png" alt="mcdeweydew's profile picture" />
+                                    <div class="user-names">
+                                        <span class="display-name">Matthew Dewey</span>
+                                        <span class="username">@mcdeweydew</span>
+                                        <span class="friend-note">1 new post <span class="dot">●</span></span>
+                                    </div>
+                                </div>
+                                <span class="following">Following</span>
+                            </div>
+
+                            <div class="friend-row">
+                                <div class="post-user">
+                                    <!-- Picture from avataaars generator -->
+                                    <img class="header-avatar" src="Images/avatars/pitadas.png" alt="pitaaa.das's profile picture" />
+                                    <div class="user-names">
+                                        <span class="display-name">Arpita Das</span>
+                                        <span class="username">@pitaaa.das</span>
+                                    </div>
+                                </div>
+                                <span class="following">Following</span>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </body>
+</html>
