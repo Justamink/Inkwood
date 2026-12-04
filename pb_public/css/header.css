@@ -1,0 +1,122 @@
+.site-header {
+    background: var(--primary-color);
+    border-bottom: 1px solid var(--primary-color-dark);
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 5rem;
+    padding-inline: 2rem;
+    min-height: 4.5rem;
+}
+
+.text-logo {
+    font-family: var(--title-font-family);
+    font-weight: 700;
+    font-size: 1.7rem;
+    color: var(--default-text-color);
+}
+
+.logo-icon {
+    color: var(--default-text-color);
+    position: relative;
+    top: -0.6rem;
+}
+
+.brand-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    text-decoration: none;
+}
+
+.brand-link:hover .logo-icon {
+    color: var(--default-text-dark);
+}
+
+.nav-primary {
+    font-family: var(--default-font-family);
+    display: flex;
+    gap: 4rem;
+    flex: 1;
+    justify-content: left;
+    align-items: stretch;
+}
+
+.nav-primary a {
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-decoration: none;
+    color: var(--default-text-color);
+    padding-inline: 2rem;
+    border-bottom: 3px solid transparent;
+    transition: background-color 0.15s ease;
+}
+
+.nav-primary a[aria-current="page"] {
+    border-bottom-color: var(--primary-color-dark);
+}
+
+.nav-primary a:hover { 
+    background-color: rgba(0, 0, 0, 0.08);
+    color: var(--default-text-dark); 
+}
+
+.header-account {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.header-account .avatar { 
+    width: 2.25rem; 
+    height: 2.25rem; 
+}
+
+.brand,
+.header-account {
+    display: flex;
+    align-items: center;
+}
+
+/* profile */
+.header-account {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.header-avatar {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    object-fit: cover;
+    background: var(--tertiary-background-color);
+    flex-shrink: 0;
+}
+
+/* handle mobile screens */
+@media (max-width: 767px) {
+    .site-header {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        padding: 0.75rem 1rem;
+    }
+
+    .nav-primary {
+        order: 3;
+        flex-basis: 100%;
+        gap: 0;
+        justify-content: space-around;
+    }
+
+    .nav-primary a {
+        padding: 0.5rem;
+        font-size: 1rem;
+    }
+}

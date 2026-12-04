@@ -1,0 +1,391 @@
+/* Shelves page (Shelves.html). Load after forms.css so the pop up styles can be adjusted here. */
+
+/* the main area takes the middle and right columns, since this page has no side panel */
+.shelves-feed {
+    grid-row: 2;
+    grid-column: 2 / -1;
+}
+
+/* top bar */
+.shelves-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.shelves-page-title {
+    font-family: var(--title-font-family);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--default-text-dark);
+}
+
+.shelf-add-btn {
+    padding: 0.5rem 1.25rem;
+    border: none;
+    border-radius: 999px;
+    background: var(--primary-color-dark);
+    color: #fff;
+    font-family: var(--default-font-family);
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.shelf-add-btn:hover {
+    background: var(--default-text-dark);
+}
+
+/* shelf carousel cards */
+.shelf-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.shelf-card-header .carousel-heading {
+    margin: 0 0 0 0.25rem;
+}
+
+.shelf-card-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+/* round + button, same look as the carousel arrows */
+.shelf-plus-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    padding: 0;
+    border-radius: 50%;
+    border: 1.5px solid var(--default-text-color);
+    background: none;
+    color: var(--default-text-color);
+    font-family: var(--default-font-family);
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.shelf-plus-btn:hover {
+    background: var(--default-text-color);
+    color: #fff;
+}
+
+.picker-item:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.shelf-view-all {
+    background: none;
+    border: none;
+    padding: 0;
+    color: var(--primary-color-dark);
+    font-family: var(--default-font-family);
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.shelf-view-all:hover {
+    text-decoration: underline;
+}
+
+.shelves-feed .carousel-scroll {
+    gap: 1.5rem;
+    min-height: 160px;
+    align-items: center;
+}
+
+.shelves-feed .carousel-cover {
+    width: 105px;
+    height: 155px;
+}
+
+.shelf-cover-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    flex-shrink: 0;
+    border-radius: 0.25rem;
+    transition: transform 0.15s ease;
+}
+
+.shelf-cover-btn:hover,
+.shelf-cover-btn:focus-visible {
+    transform: translateY(-3px);
+}
+
+.shelf-empty {
+    color: var(--neutral-color);
+    font-size: 0.95rem;
+    margin-left: 0.25rem;
+}
+
+/* ---------- pop ups ---------- */
+
+.shelf-list-dialog {
+    width: min(92vw, 720px);
+    max-height: min(85vh, 760px);
+}
+
+.shelf-list-dialog .picker-inner {
+    max-height: min(85vh, 760px);
+}
+
+.shelf-small-dialog {
+    width: min(92vw, 420px);
+}
+
+.picker-title {
+    font-family: var(--title-font-family);
+    color: var(--default-text-dark);
+}
+
+.picker-item-shelf {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--primary-color-dark);
+}
+
+.shelf-dialog-book {
+    color: var(--neutral-color);
+}
+
+/* choose a shelf */
+.shelf-choices {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.shelf-choice-btn {
+    padding: 0.7rem 1rem;
+    border: none;
+    border-radius: 999px;
+    background: var(--primary-color-dark);
+    color: #fff;
+    font-family: var(--default-font-family);
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.shelf-choice-btn:hover {
+    background: var(--default-text-dark);
+}
+
+/* pill buttons used in the pop ups */
+.shelf-action-btn {
+    padding: 0.3rem 0.9rem;
+    border: 1px solid var(--primary-color-dark);
+    border-radius: 999px;
+    background: none;
+    color: var(--primary-color-dark);
+    font-family: var(--default-font-family);
+    font-weight: 700;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.shelf-action-btn:hover {
+    background: var(--primary-color-dark);
+    color: #fff;
+}
+
+.shelf-action-btn.is-primary {
+    background: var(--primary-color-dark);
+    color: #fff;
+}
+
+.shelf-action-btn.is-primary:hover {
+    background: var(--default-text-dark);
+}
+
+.shelf-action-btn.is-danger {
+    border-color: #b3261e;
+    color: #b3261e;
+}
+
+.shelf-action-btn.is-danger:hover {
+    background: #b3261e;
+    color: #fff;
+}
+
+.shelf-action-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.shelf-action-btn[hidden] {
+    display: none;
+}
+
+#chapterNone {
+    align-self: flex-start;
+}
+
+.chapter-btn.is-selected {
+    background: var(--primary-color-dark);
+    border-color: var(--primary-color-dark);
+}
+
+/* ---------- the full shelf list ---------- */
+
+.shelf-list {
+    gap: 0.75rem;
+}
+
+.shelf-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 0.75rem;
+    border: 1px solid #e3e3e3;
+    border-radius: 12px;
+}
+
+.shelf-row-cover {
+    width: 64px;
+    height: 96px;
+    object-fit: cover;
+    border-radius: 4px;
+    background: var(--tertiary-background-color);
+    flex-shrink: 0;
+}
+
+.shelf-row-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    min-width: 0;
+    flex: 1;
+}
+
+.shelf-detail {
+    font-size: 0.9rem;
+    color: var(--default-text-color);
+}
+
+.shelf-rating-line {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.shelf-row-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.4rem;
+}
+
+/* reading progress bar */
+.shelf-progress {
+    height: 6px;
+    border-radius: 999px;
+    background: var(--secondary-background-color);
+    overflow: hidden;
+}
+
+.shelf-progress-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--primary-color-dark);
+}
+
+/* ---------- stars (half stars supported) ---------- */
+
+.shelf-stars {
+    position: relative;
+    display: inline-block;
+    font-size: 1.1rem;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.shelf-stars .stars-bg {
+    color: var(--tertiary-background-color);
+}
+
+.shelf-stars .stars-fg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: var(--rating, 0%);
+    overflow: hidden;
+    white-space: nowrap;
+    color: var(--accent-color-dark);
+}
+
+/* the picker in the rating pop up */
+.rating-picker-wrap {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.star-picker {
+    font-size: 2.4rem;
+}
+
+.star-halves {
+    position: absolute;
+    inset: 0;
+    display: flex;
+}
+
+.star-half {
+    flex: 1;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.star-half:focus-visible {
+    outline: 2px solid var(--primary-color-dark);
+    outline-offset: -2px;
+}
+
+.rating-value {
+    color: var(--neutral-color);
+    font-size: 0.95rem;
+}
+
+.rating-actions {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+}
+
+/* handle mobile screens */
+@media (max-width: 767px) {
+    .shelves-feed {
+        grid-row: auto;
+        grid-column: 1;
+    }
+
+    .shelves-toolbar {
+        flex-wrap: wrap;
+    }
+
+    .shelf-row {
+        gap: 0.75rem;
+    }
+}

@@ -1,0 +1,92 @@
+/* so only main feed scrolls */
+.app-shell {
+    display: grid;
+    grid-template-columns: 220px 1fr 500px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "header header  header"
+        "sidebar main   shelves";
+    height: 100vh;
+    
+}
+
+/* prevent entire page from scrolling */
+html, body {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* place header, footer, and sidebar */
+.site-header { 
+    grid-area: header; 
+}
+
+.sidebar { 
+    grid-area: sidebar; 
+    overflow: hidden; 
+}
+
+.site-footer {
+    grid-area: footer;
+}
+
+.feed {
+    grid-area: main;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background: var(--primary-background-color);
+    min-height: 0;
+
+    /* hide visible scrollbar on feed for various browsers */
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+/* hide feed scrollbar for other browsers */
+.feed::-webkit-scrollbar {
+    display: none;
+}
+
+.shelves-panel {
+    padding: 1.5rem 2rem;
+    background: var(--primary-background-color);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* dynamic for mobile screens */
+@media (max-width: 767px) {
+    /* let the whole page scroll */
+    html, body {
+        height: auto;
+        overflow: auto;
+    }
+
+    /* 1 stacked column */
+    .app-shell {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "header"
+            "sidebar"
+            "main"
+            "shelves";
+        height: auto;
+    }
+
+    .feed {
+        overflow: visible;
+        padding: 1rem;
+    }
+
+    .shelves-panel {
+        grid-area: shelves;
+        padding: 1rem;
+    }
+}

@@ -1,0 +1,247 @@
+/* post */
+.post {
+    background: var(--card-background-color);
+    border-radius: 0.75rem;
+    padding: 1.25rem 1.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.post:hover {
+    background-color: rgba(0, 0, 0, 0.04);
+}
+
+/* user and book info */
+.post-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.post-user {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.avatar {
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    background: var(--tertiary-background-color);
+    flex-shrink: 0;
+    object-fit: cover;
+}
+
+.user-names {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.display-name {
+    font-weight: 700;
+    color: var(--default-text-color);
+    font-size: 1rem;
+}
+
+.username {
+    font-size: 0.875rem;
+    color: var(--neutral-color);
+}
+
+.book-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+    line-height: 1.3;
+}
+
+.book-title {
+    font-weight: 700;
+    color: var(--default-text-color);
+    font-size: 1rem;
+}
+
+.book-author {
+    font-size: 0.875rem;
+    color: var(--neutral-color);
+}
+
+/* image + text */
+.post-content {
+    display: flex;
+    gap: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+/* so spoiler button only covers text content */
+.post-text-wrap {
+    position: relative;
+    flex: 1;
+}
+
+.post-cover {
+    width: 120px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 0.25rem;
+    background: var(--tertiary-background-color);
+    flex-shrink: 0;
+}
+
+.post-text {
+    font-family: var(--default-font-family);
+    color: var(--default-text-color);
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* tags */
+.post-tags {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.tag {
+    display: inline-block;
+    padding: 0.3rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #fff;
+    background: var(--primary-color-dark);
+}
+
+/* post footer */
+.post-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--border-color);
+    padding-top: 0.75rem;
+}
+
+.post-actions {
+    display: flex;
+    gap: 1.5rem;
+    position: relative;
+}
+
+.post-action {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--neutral-color);
+    font-weight: 700;
+    padding: 0;
+}
+
+.post-action:hover {
+    color: var(--default-text-color);
+}
+
+.action-icon {
+    width: 1.1rem;
+    height: 1.1rem;
+}
+
+/* spoiler button stuff */
+.post.is-spoiler .post-text {
+    filter: blur(4px);
+    user-select: none;
+    pointer-events: none;
+}
+
+.spoiler-overlay-btn {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 999px;
+    background: var(--primary-color-dark);
+    color: #fff;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    z-index: 1;
+    white-space: nowrap;
+    transition: background-color 0.15s ease;
+}
+
+.spoiler-overlay-btn:hover {
+    background: var(--default-text-dark);
+}
+
+.post.is-spoiler .spoiler-overlay-btn {
+    display: inline-block;
+}
+
+.hide-spoiler-btn {
+    display: none;
+    padding: 0.3rem 0.9rem;
+    border: 1px solid var(--primary-color-dark);
+    border-radius: 999px;
+    background: none;
+    color: var(--primary-color-dark);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.hide-spoiler-btn:hover {
+    background: var(--primary-color-dark);
+    color: #fff;
+}
+
+.post:not(.is-spoiler) .hide-spoiler-btn {
+    display: inline-block;
+}
+
+.timestamp {
+    font-size: 0.8rem;
+    color: var(--neutral-color);
+}
+
+/* handle mobile screens */
+@media (max-width: 767px) {
+    .post {
+        padding: 1rem;
+    }
+
+    /* user info and book info stack*/
+    .post-top {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .book-info {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .post-content {
+        flex-direction: column;
+    }
+
+    .post-cover {
+        width: 40%;
+        max-width: 120px;
+        height: auto;
+    }
+
+    .post-footer {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+}

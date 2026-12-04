@@ -1,0 +1,170 @@
+/* Shared by PostCreation.html (book + chapter pickers) and Post.html (error lines).
+   Colors are neutral: swap in your site's colors/variables. */
+
+/* red error line under a form or button row */
+.form-error {
+    margin: 8px 0 0;
+    color: #b3261e;
+    font-size: 0.9rem;
+}
+
+.form-error[hidden] {
+    display: none;
+}
+
+/* Select Book / Select Chapter while locked */
+.select-book-btn:disabled,
+.select-chapter-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ---------- pop ups ---------- */
+
+.picker-dialog {
+    border: none;
+    border-radius: 16px;
+    padding: 0; /* the inner box has the padding, so clicks on the dark backdrop can close it */
+    width: min(92vw, 520px);
+    max-height: min(80vh, 640px);
+    overflow: hidden;
+    background: #fff;
+    color: inherit;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.picker-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.picker-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 24px;
+    box-sizing: border-box;
+    max-height: min(80vh, 640px);
+}
+
+.picker-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.picker-title {
+    margin: 0;
+    font-size: 1.3rem;
+}
+
+.picker-close {
+    font: inherit;
+    font-size: 1.6rem;
+    line-height: 1;
+    padding: 2px 10px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+.picker-close:hover {
+    background: rgba(0, 0, 0, 0.06);
+}
+
+.picker-search {
+    font: inherit;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #c9c9c9;
+    border-radius: 8px;
+}
+
+/* ---------- book list ---------- */
+
+.picker-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.picker-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #e3e3e3;
+    border-radius: 12px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.picker-item:hover,
+.picker-item:focus-visible {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.picker-cover {
+    width: 48px;
+    height: 72px;
+    object-fit: cover;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+.picker-item-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.picker-item-title {
+    font-weight: 700;
+}
+
+.picker-item-author {
+    opacity: 0.75;
+    font-size: 0.9rem;
+}
+
+/* ---------- chapter grid ---------- */
+
+.chapter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(52px, 1fr));
+    gap: 8px;
+    overflow-y: auto;
+}
+
+.chapter-btn {
+    font: inherit;
+    padding: 10px 0;
+    border: 1px solid #c9c9c9;
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+.chapter-btn:hover,
+.chapter-btn:focus-visible {
+    background: rgba(0, 0, 0, 0.06);
+}
+
+.chapter-btn.is-selected {
+    background: #222;
+    border-color: #222;
+    color: #fff;
+}
